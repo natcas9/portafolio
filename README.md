@@ -1,6 +1,6 @@
 # Portafolio
 
-Este es mi portafolio personal, creado para mostar mis proyectos y experiencia.
+Este es mi portafolio personal, creado para mostrar mis proyectos y experiencia.
 
 ## Tecnologías
 
