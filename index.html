@@ -1,38 +1,458 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Natalia Casarin — Portafolio</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header>
-    <h1>Natalia Casarin</h1>
-    <p>Desarrolladora de software</p>
-  </header>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Natalia Casarín — Operations Coordinator &amp; Data Intelligence
+    </title>
+    <meta
+      name="description"
+      content="Natalia Casarín's portfolio: international operations coordinator with a data-driven mindset. FIFA World Cup 2026™ alum, BMW Group, Universidad Panamericana."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=2" />
+  </head>
+  <body>
+    <div class="noise-overlay"></div>
 
-  <main>
-    <section id="about">
-      <h2>Sobre mí</h2>
-      <p>Bienvenido a mi portafolio. Aquí compartiré mis proyectos y experiencia.</p>
-    </section>
+    <header class="nav" id="nav">
+      <a href="#top" class="nav__logo">NC<span>.</span></a>
+      <button
+        class="nav__toggle"
+        id="navToggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav__cta">Contact</a>
+      </nav>
+    </header>
 
-    <section id="projects">
-      <h2>Proyectos</h2>
-      <ul>
-        <li>Próximamente...</li>
-      </ul>
-    </section>
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero__layout">
+          <div class="hero__copy">
+            <p class="reveal hero__eyebrow">
+              FIFA World Cup 2026™ Alum · Data &amp; Ops Coordinator
+            </p>
+            <h1 class="reveal hero__title">
+              From World Cup logistics<br />
+              to <span class="hero__title-accent">data</span> logic.
+            </h1>
+            <p class="reveal hero__subtitle">
+              I coordinated access operations for the FIFA World Cup 2026™ in Mexico City—powered by a background in data and cybersecurity. Now looking for opportunities where technology and operations make an impact.
+            </p>
+            <div class="reveal hero__actions">
+              <a href="#projects" class="btn btn--primary">View projects</a>
+              <!-- TODO(Natalia): add your resume at assets/CV-Natalia-Casarin.pdf -->
+        
+            </div>
+          </div>
 
-    <section id="contact">
-      <h2>Contacto</h2>
-      <p>Email: <a href="mailto:natalia.casarin02@gmail.com">natalia.casarin02@gmail.com</a></p>
-    </section>
-  </main>
+          <div class="reveal hero__visual">
+            <div class="photo-card photo-card--tilt">
+              <img
+                src="assets/photos/hero-estadio.jpg"
+                alt="Natalia on the field during the FIFA World Cup 2026™"
+              />
+            </div>
+            <span class="sticker sticker--1">Coordinator ✈️</span>
+            <span class="sticker sticker--2">Data nerd 🔐</span>
+            <span class="sticker sticker--3">World Cup 2026 ⚽</span>
+          </div>
+        </div>
+      </section>
 
-  <footer>
-    <p>&copy; 2026 Natalia Casarin</p>
-  </footer>
-</body>
+      <!-- MARQUEE -->
+      <div class="marquee" id="marquee" aria-hidden="true">
+        <div class="marquee__track" id="marqueeTrack">
+          <span>FIFA World Cup 2026™</span><span>•</span>
+          <span>Data Intelligence</span><span>•</span>
+          <span>Cybersecurity</span><span>•</span>
+          <span>Global Operations</span><span>•</span>
+          <span>Madrid</span><span>•</span>
+        </div>
+      </div>
+
+      <!-- ABOUT -->
+      <section class="section section--wash section--wash-peony" id="about">
+        <p class="reveal section__eyebrow">✨ About</p>
+        <h2 class="reveal section__title">
+          Two ways of thinking, one approach.
+        </h2>
+        <div class="about__grid">
+          <div class="reveal about__card">
+            <div class="about__photo-frame">
+              <img
+                src="assets/photos/about-retrato.jpg"
+                alt="Portrait of Natalia Casarín"
+              />
+            </div>
+            <div class="pill-row about__tags">
+              <span class="pill pill--mint">Madrid Alum 🇪🇸</span>
+              <span class="pill pill--pink">World Cup 2026 ⚽</span>
+              <span class="pill pill--sky">Cybersecurity 🔐</span>
+              <span class="pill pill--sun">Volunteer 🌏</span>
+              <span class="pill pill--mint">Data Nerd 📊</span>
+              <span class="pill pill--pink">BMW Alum 🚗</span>
+            </div>
+          </div>
+          <div class="about__text">
+            <p class="reveal about__lead">
+              I'm Natalia — an operations coordinator with a mind trained in
+              data and cybersecurity. My journey began as an IT Scholar at
+              <strong>BMW Group Mexico</strong>, followed by a year in Madrid as
+              an exchange student at <strong>Universidad Complutense</strong>,
+              where I learned to adapt quickly and collaborate in multicultural
+              environments. Most recently, I led access management for the
+              <strong>FIFA World Cup 2026™</strong> in Mexico City, overseeing
+              operations during one of the world's biggest sporting events.
+            </p>
+            <p class="reveal about__lead">
+              I will graduate in June 2027 with a Bachelor's degree in Data
+              Intelligence &amp; Cybersecurity Engineering from Universidad
+              Panamericana, with a specialization in Operations Management.
+              Outside of work, you'll usually find me coordinating a different
+              kind of logistics—planning a trip to Thailand or Bali for
+              international volunteering, or making sure I don't miss the next
+              major sporting event.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section
+        class="section section--wash section--wash-pistachio"
+        id="experience"
+      >
+        <p class="reveal section__eyebrow section__eyebrow--orange">
+          🗂️ Experience
+        </p>
+        <h2 class="reveal section__title">
+          Real-world operations, at a global scale.
+        </h2>
+
+        <div class="timeline">
+          <article class="reveal timeline__item">
+            <div class="timeline__marker timeline__marker--mint">⚽</div>
+            <div class="timeline__card">
+              <div class="timeline__photo">
+                <img
+                  src="assets/photos/evento-balon.jpg"
+                  alt="Natalia at a FIFA World Cup 2026™ event"
+                />
+              </div>
+              <span class="timeline__date">May — Jul 2026</span>
+              <h3>Access Management Coordinator</h3>
+              <p class="timeline__org">FIFA World Cup 2026™</p>
+              <p>
+                Coordinated on-site accreditation and access management across
+                Canada, Mexico, and the US for one of the world's biggest
+                sporting events.
+              </p>
+              <div class="tag-row">
+                <span class="tag tag--mint">International Logistics</span>
+                <span class="tag tag--pink">Stakeholder Management</span>
+                <span class="tag tag--sky">Multi-Country</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="reveal timeline__item">
+            <div class="timeline__marker timeline__marker--sky">🩺</div>
+            <div class="timeline__card">
+              <span class="timeline__date">Jan — May 2026</span>
+              <h3>Access Management &amp; Medical Intern</h3>
+              <p class="timeline__org">FIFA World Cup 2026™</p>
+              <p>
+                Supported pre-tournament accreditation workflows and
+                medical/health protocol coordination ahead of the FIFA World Cup
+                2026™.
+              </p>
+              <div class="tag-row">
+                <span class="tag tag--sky">Accreditation</span>
+                <span class="tag tag--mint">Health &amp; Safety</span>
+                <span class="tag tag--pink">Pre-Tournament Ops</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="reveal timeline__item">
+            <div class="timeline__marker timeline__marker--pink">🎓</div>
+            <div class="timeline__card">
+              <span class="timeline__date">2025</span>
+              <h3>Academic Exchange</h3>
+              <p class="timeline__org">Universidad Complutense de Madrid</p>
+              <p>
+                A full year in Madrid that broadened my global perspective and
+                my ability to work across multicultural teams.
+              </p>
+              <div class="tag-row">
+                <span class="tag tag--pink">Global Perspective</span>
+                <span class="tag tag--sun">Multicultural</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="reveal timeline__item">
+            <div class="timeline__marker timeline__marker--sun">🌏</div>
+            <div class="timeline__card">
+              <div class="timeline__photo">
+                <img
+                  src="assets/photos/voluntariado-elefante.jpg"
+                  alt="Natalia volunteering at an elephant sanctuary in Thailand"
+                />
+              </div>
+              <span class="timeline__date">Summer 2024 &amp; Summer 2025</span>
+              <h3>International Volunteer</h3>
+              <p class="timeline__org">
+                Travelers with Cause — Thailand &amp; Bali
+              </p>
+              <p>
+                International volunteer projects focused on local communities
+                and social impact.
+              </p>
+              <div class="tag-row">
+                <span class="tag tag--sun">Volunteering</span>
+                <span class="tag tag--mint">Social Impact</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="reveal timeline__item">
+            <div class="timeline__marker timeline__marker--sky">🚗</div>
+            <div class="timeline__card">
+              <span class="timeline__date">2024</span>
+              <h3>IT Scholar</h3>
+              <p class="timeline__org">BMW Group Mexico</p>
+              <p>
+                Supported IT projects and processes, applying data analysis at a
+                corporate scale.
+              </p>
+              <div class="tag-row">
+                <span class="tag tag--sky">IT</span>
+                <span class="tag tag--mint">Process</span>
+                <span class="tag tag--pink">Data</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section section--wash section--wash-orange" id="projects">
+        <p class="reveal section__eyebrow section__eyebrow--olive">
+          🚀 Projects
+        </p>
+        <h2 class="reveal section__title">
+          Where technical meets operational.
+        </h2>
+        <p class="reveal section__note">
+          This section is under construction — case studies on data &amp;
+          cybersecurity, and event coordination are coming soon.
+        </p>
+
+        <div class="project-grid">
+          <article class="reveal project-card project-card--empty">
+            <span class="project-card__kicker">Data &amp; Cybersecurity</span>
+            <h3>Coming soon</h3>
+            <p>
+              A documented technical project: data analysis, security, or
+              automation.
+            </p>
+            <div class="tag-row">
+              <span class="tag tag--muted">SQL</span>
+              <span class="tag tag--muted">Python</span>
+            </div>
+          </article>
+
+          <article class="reveal project-card project-card--empty">
+            <span class="project-card__kicker">Coordination &amp; Events</span>
+            <h3>Coming soon</h3>
+            <p>
+              A case study in logistics and large-scale operations coordination.
+            </p>
+            <div class="tag-row">
+              <span class="tag tag--muted">Logistics</span>
+              <span class="tag tag--muted">Stakeholders</span>
+            </div>
+          </article>
+
+      
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section
+        class="section section--wash section--wash-pistachio"
+        id="education"
+      >
+        <p class="reveal section__eyebrow section__eyebrow--burgundy">
+          🎓 Education &amp; Certifications
+        </p>
+        <h2 class="reveal section__title">International-caliber training.</h2>
+
+        <div class="badge-grid">
+          <div class="reveal badge-card">
+            <div class="badge-card__mark">UP</div>
+            <div>
+              <h3>Universidad Panamericana</h3>
+              <p>B.Eng. in Data Intelligence &amp; Cybersecurity</p>
+              <span class="badge-card__meta">Graduating · June 2026</span>
+            </div>
+          </div>
+
+          <div class="reveal badge-card">
+            <div class="badge-card__mark">UCM</div>
+            <div>
+              <h3>Universidad Complutense de Madrid</h3>
+              <p>Academic exchange year</p>
+              <span class="badge-card__meta">Madrid, Spain</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section section--wash section--wash-fuchsia" id="skills">
+        <p class="reveal section__eyebrow">🛠️ Skills</p>
+        <h2 class="reveal section__title">
+          Analytical and human, in equal measure.
+        </h2>
+
+        <div class="skills__grid">
+          <div class="reveal skills__group">
+            <h3>Technical</h3>
+            <div class="pill-row">
+              <span class="pill">Data Analysis</span>
+              <span class="pill">Cybersecurity</span>
+              <span class="pill">SQL</span>
+              <span class="pill">Python</span>
+              <span class="pill">Power BI / Excel</span>
+              <span class="pill">Risk Management</span>
+            </div>
+          </div>
+
+          <div class="reveal skills__group">
+            <h3>Coordination</h3>
+            <div class="pill-row">
+              <span class="pill">Access Management</span>
+              <span class="pill">Event Logistics</span>
+              <span class="pill">Volunteer Coordination</span>
+              <span class="pill">Cross-Cultural Communication</span>
+              <span class="pill">Stakeholder Management</span>
+              <span class="pill">Problem Solving</span>
+            </div>
+          </div>
+
+          <div class="reveal skills__group">
+            <h3>Languages</h3>
+            <div class="pill-row">
+              <span class="pill">Spanish · Native</span>
+              <span class="pill">English · Fluent</span>
+              <span class="pill">Portuguese · Beginner</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LOOKING FOR -->
+      <section class="section section--dark" id="looking-for">
+        <div class="looking-for__layout">
+          <div class="looking-for__col">
+            <p class="reveal section__eyebrow section__eyebrow--light">
+              🌍 What I'm looking for
+            </p>
+            <h2 class="reveal section__title section__title--light">
+              Coordination and operations, at a global scale.
+            </h2>
+            <p class="reveal looking-for__text">
+              I'm looking for coordination and operations roles at organizations
+              with international reach — sports, entertainment, or technology —
+              where I can connect human logistics with data intelligence.
+              Available starting July 2026.
+            </p>
+            <div class="reveal pill-row">
+              <span class="pill pill--dark">Operations</span>
+              <span class="pill pill--dark">Event Coordination</span>
+              <span class="pill pill--dark">Data Intelligence</span>
+              <span class="pill pill--dark">Sports &amp; Entertainment</span>
+            </div>
+          </div>
+
+          <div class="reveal globe-wrap">
+            <div id="globo"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section section--tint" id="contact">
+        <p class="reveal section__eyebrow">💌 Contact</p>
+        <h2 class="reveal section__title">Let's talk.</h2>
+        <p class="reveal contact__handwritten">I'd love to hear from you! 👋</p>
+        <p class="reveal section__note">
+          Always open to talk about opportunities, collaborations, or just the
+          next event.
+        </p>
+        <div class="reveal contact__actions">
+          <a href="mailto:natalia.casarin02@gmail.com" class="btn btn--primary"
+            >Send an email</a
+          >
+          <a
+            href="https://www.linkedin.com/in/natalia-casarin-sanchez"
+            class="btn btn--ghost"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <a href="#top" class="footer__logo">NC<span>.</span></a>
+        <nav class="footer__links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer__social">
+          <a href="mailto:natalia.casarin02@gmail.com">Email</a>
+          <a
+            href="https://www.linkedin.com/in/natalia-casarin-sanchez"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Natalia Casarín Sánchez</p>
+        <a href="#top" class="footer__top-link">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>
